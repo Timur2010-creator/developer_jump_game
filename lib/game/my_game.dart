@@ -51,7 +51,7 @@ class MyGame extends FlameGame
   void _setupGame() {
     add(Background());
 
-    player = Player('player1.png');
+    player = Player('player2.png');
     add(player);
 
     add(ObstaclePair());
